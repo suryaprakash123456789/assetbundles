@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_demopipline:
+      name: demopipline
+      libraries:
+        - glob:
+            include: ../../src/pipelines/demopipline/transformations/**
+      schema: bronze
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: assetbundle
+      serverless: true
+      root_path: ../../src/pipelines/demopipline
